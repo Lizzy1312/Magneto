@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>🧲 MagnetoLab</h1>
+      <p>Laboratorio Virtual de Electromagnetismo</p>
+
+      <div class="institution">
+        <p>Universidad Nacional del Altiplano – Puno</p>
+        <p>Facultad de Ciencias de la Educación</p>
+        <p>Escuela Profesional de Educación Secundaria</p>
+        <p>Especialidad: Matemática, Física, Computación e Informática</p>
+      </div>
+
+      <div class="author">
+        <p>Desarrollado por:</p>
+        <h2>Liz Gabriela Chambi Apaza</h2>
+        <p>Curso: Física III</p>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-magnet">
+        <span>N</span>
+        <span>S</span>
+      </div>
+      <p>Corriente eléctrica ↔ campo magnético</p>
+    </div>
+  </header>
+
+  <main class="labs">
+
+    <!-- LABORATORIO 1 -->
+    <section class="lab-card" id="lab-oersted">
+      <div class="lab-title">
+        <span>1</span>
+        <h2>Campo magnético generado por una corriente</h2>
+      </div>
+
+      <div class="lab-content">
+
+        <div class="experiment-stage oersted-stage">
+
+          <div class="power-supply">
+            <h3>FUENTE DC</h3>
+            <div class="display"><span id="currentDisplay">5.0</span> A</div>
+            <div class="terminal black"></div>
+            <div class="terminal red"></div>
+          </div>
+
+          <div class="switch-box" id="switchBox">
+            <div class="switch-light"></div>
+            <p id="switchText">ON</p>
+          </div>
+
+          <div class="wire-red wire-red-1"></div>
+          <div class="wire-red wire-red-2"></div>
+          <div class="wire-black wire-black-1"></div>
+          <div class="wire-black wire-black-2"></div>
+
+          <div class="support support-left"></div>
+          <div class="support support-right"></div>
+
+          <div class="main-wire" id="mainWire"></div>
+          <div class="wire-label">CONDUCTOR RECTO</div>
+          <div class="current-arrow" id="currentArrow">I →</div>
+
+          <div class="field-rings" id="fieldRings">
+            <div class="ring ring1"></div>
+            <div class="ring ring2"></div>
+            <div class="ring ring3"></div>
+          </div>
+
+          <div class="compass">
+            <div class="compass-face">
+              <span class="north-label">N</span>
+              <span class="south-label">S</span>
+              <span class="east-label">E</span>
+              <span class="west-label">O</span>
+              <div class="compass-needle" id="compassNeedle"></div>
+            </div>
+            <p>BRÚJULA</p>
+          </div>
+
+          <div class="right-hand">
+            <div class="hand-icon">👍</div>
+            <h3>Regla de la mano derecha</h3>
+            <p><b>Pulgar:</b> corriente eléctrica</p>
+            <p><b>Dedos:</b> campo magnético</p>
+          </div>
+
+        </div>
+
+        <aside class="control-panel">
+          <h3>CONTROLES</h3>
+
+          <label>Corriente eléctrica (I)</label>
+          <input type="range" id="currentInput" min="0" max="10" step="0.1" value="5">
+          <p><b id="currentValue">5.0 A</b></p>
+
+          <label>Altura del cable</label>
+          <input type="range" id="wireHeight" min="0" max="100" value="45">
+          <p><b id="heightValue">2.0 cm</b></p>
+
+          <button id="togglePower">Encender / Apagar</button>
+          <button id="reverseCurrent">Invertir corriente</button>
+
+          <div class="data-box">
+            <h4>DATOS</h4>
+            <p>Campo aproximado: <b id="fieldValue">0.50 T</b></p>
+            <p>Dirección: <b id="directionValue">Antihorario</b></p>
+          </div>
+
+          <div class="explain-box">
+            <h4>¿Qué ocurre?</h4>
+            <p id="oerstedExplanation">
+              Al circular corriente por el conductor, se genera un campo magnético circular alrededor del cable.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- LABORATORIO 2 -->
+    <section class="lab-card" id="lab-faraday">
+      <div class="lab-title">
+        <span>2</span>
+        <h2>Inducción electromagnética</h2>
+      </div>
+
+      <div class="lab-content">
+
+        <div class="experiment-stage faraday-stage">
+
+          <div class="moving-magnet" id="movingMagnet">
+            <span>N</span>
+            <span>S</span>
+          </div>
+
+          <div class="move-arrow">↔</div>
+          <p class="move-text">Mueve el imán dentro y fuera de la bobina</p>
+
+          <div class="coil-holder left-holder"></div>
+          <div class="coil-holder right-holder"></div>
+
+          <div class="coil-real">
+            <div class="coil-turn turn1"></div>
+            <div class="coil-turn turn2"></div>
+            <div class="coil-turn turn3"></div>
+            <div class="coil-turn turn4"></div>
+            <div class="coil-turn turn5"></div>
+            <div class="coil-turn turn6"></div>
+            <div class="coil-turn turn7"></div>
+          </div>
+
+          <div class="coil-wire red-to-meter"></div>
+          <div class="coil-wire black-to-meter"></div>
+
+          <div class="galvanometer">
+            <h3>GALVANÓMETRO</h3>
+            <div class="meter-face">
+              <span class="scale-left">-10</span>
+              <span class="scale-center">0</span>
+              <span class="scale-right">+10</span>
+              <div class="g-needle" id="gNeedle"></div>
+            </div>
+            <p id="gValue">0.00 mV</p>
+            <div class="meter-terminals">
+              <span class="minus">−</span>
+              <span class="plus">+</span>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="control-panel">
+          <h3>CONTROLES</h3>
+
+          <label>Posición del imán</label>
+          <input type="range" id="magnetPosition" min="0" max="100" value="20">
+
+          <label>Velocidad</label>
+          <input type="range" id="magnetSpeed" min="1" max="10" value="5">
+          <p><b id="speedValue">5</b></p>
+
+          <button id="autoMove">Movimiento automático</button>
+          <button id="resetFaraday">Reiniciar</button>
+
+          <div class="data-box">
+            <h4>DATOS</h4>
+            <p>Voltaje inducido: <b id="inducedVoltage">0.00 mV</b></p>
+            <p>Sentido: <b id="inducedDirection">Sin corriente</b></p>
+          </div>
+
+          <div class="explain-box">
+            <h4>¿Qué ocurre?</h4>
+            <p id="faradayExplanation">
+              Al introducir o sacar el imán de la bobina cambia el flujo magnético y se induce corriente eléctrica.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><b>MagnetoLab</b> — Laboratorio Virtual de Electromagnetismo</p>
+    <p>Desarrollado por Liz Gabriela Chambi Apaza · Física III · 2026</p>
+  </footer>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
